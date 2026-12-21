@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Veroo ♡</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(
+    ellipse at center,
+    #382034,
+    #120b18 65%,
+    #050408
+  );
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 550px;
+  padding: 25px 18px;
+}
+
+.small {
+  color: #e6bdcf;
+  font: 11px Arial;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 65px;
+  font-weight: normal;
+  color: #f8dce8;
+  margin: 12px 0;
+  text-shadow: 0 0 25px #eaa5c2;
+}
+
+.subtitle {
+  color: #d7b8cb;
+  font-size: 14px;
+}
+
+.bouquet {
+  width: 100%;
+  max-height: 560px;
+  object-fit: contain;
+  margin: 15px auto;
+  display: block;
+  filter: drop-shadow(0 15px 25px #0008);
+  animation: appear 2s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+button {
+  padding: 16px 28px;
+  border: 1px solid #e7b8ca;
+  border-radius: 40px;
+  background: linear-gradient(135deg,#f4d5e0,#c27c9b);
+  color: #321725;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.message {
+  display: none;
+  color: #f8e7ee;
+  font-size: 20px;
+  line-height: 1.8;
+  margin-top: 25px;
+  animation: appear 1.5s ease;
+}
+
+.message.show {
+  display: block;
+}
+
+footer {
+  margin-top: 25px;
+  color: #c8aebf;
+  font: 11px Arial;
+  letter-spacing: 3px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="small">
+    A little something, just for
+  </div>
+
+  <h1>Veroo ♡</h1>
+
+  <p class="subtitle">
+    Because you deserve beautiful things 🌷
+  </p>
+
+  <img
+    class="bouquet"
+    src="veroo-bouquet.png"
+    alt="A beautiful bouquet for Veroo"
+  >
+
+  <button onclick="openGift()" id="giftButton">
+    OPEN YOUR SURPRISE ♡
+  </button>
+
+  <div class="message" id="message">
+    For Veroo ♡
+
+    <p>
+      You deserve all the beautiful things
+      this world has to offer.
+    </p>
+
+    <p>
+      Sending you lots of love 🌷🦋
+    </p>
+
+    <p>Always special, always loved.</p>
+  </div>
+
+  <footer>
+    MADE WITH LOVE, JUST FOR YOU
+  </footer>
+
+</div>
+
+<script>
+function openGift() {
+  document.getElementById("message")
+    .classList.add("show");
+
+  document.getElementById("giftButton")
+    .innerText = "LOTS OF LOVE FOR YOU ♡";
+}
+</script>
+
+</body>
+</html>
